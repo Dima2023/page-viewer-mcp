@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Dima2023/page-viewer-mcp",
+  "title": "Web Page Viewer for AI Agents",
+  "description": "Open any public web page in a real browser: read its text, take a screenshot or save a PDF.",
+  "version": "0.1.3",
+  "websiteUrl": "https://apify.com/jinn-apps/page-viewer-mcp",
+  "repository": {
+    "url": "https://github.com/Dima2023/page-viewer-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jinn-apps--page-viewer-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your Apify API token>. Pay per use: $0.01 per opened page, billed to your Apify account.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
